@@ -1,3 +1,4 @@
 hello m adding the text
 hello adding second line
-added line same conflict merge
+hello there merging config siraj
+
